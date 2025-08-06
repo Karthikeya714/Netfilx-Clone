@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Clone - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-home">
+  <header class="header">
+    <div class="header-left">
+      <!-- Add mobile menu button -->
+      <button class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <!-- Regular navigation -->
+      <nav class="nav-links">
+        <a href="home.html" class="active">Popular Movies</a>
+        <a href="#" id="myListNav">My List</a>
+      </nav>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+      <button class="close-menu">
+        <i class="fas fa-times"></i>
+      </button>
+      <nav class="nav-links">
+        <a href="home.html" class="active">Popular Movies</a>
+        <a href="#" id="myListMobileNav">My List</a>
+      </nav>
+      <div class="mobile-profile">
+        <div class="user-info">
+          <div class="avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <span class="user-name">Netflix User</span>
+        </div>
+        <button id="mobileLogoutBtn" class="action-btn">
+          <i class="fas fa-sign-out-alt"></i>
+          Logout
+        </button>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Search movies...">
+      </div>
+      <button id="logoutBtn" class="action-btn">
+        <i class="fas fa-sign-out-alt"></i>
+        Logout
+      </button>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="section-header">
+        <h2>Popular Movies</h2>
+      </div>
+
+      <!-- Genre Filters -->
+      <div class="genre-filters">
+        <button class="genre-btn active" data-genre="all">All</button>
+        <button class="genre-btn" data-genre="Action">Action</button>
+        <button class="genre-btn" data-genre="Drama">Drama</button>
+        <button class="genre-btn" data-genre="Science Fiction">Sci-Fi</button>
+        <button class="genre-btn" data-genre="Comedy">Comedy</button>
+        <button class="genre-btn" data-genre="Horror">Horror</button>
+        <button class="genre-btn" data-genre="Adventure">Adventure</button>
+        <button class="genre-btn" data-genre="Animation">Animation</button>
+        <button class="genre-btn" data-genre="Crime">Crime</button>
+        <button class="genre-btn" data-genre="Fantasy">Fantasy</button>
+        <button class="genre-btn" data-genre="Romance">Romance</button>
+        <button class="genre-btn" data-genre="Thriller">Thriller</button>
+      </div>
+
+      <!-- Error Message -->
+      <div id="errorMessage" class="alert alert-error" style="display: none;"></div>
+
+      <!-- Movie Grid -->
+      <div id="movieGrid" class="movie-grid"></div>
+    </div>
+  </main>
+
+  <script type="module" src="script.js"></script>
+  <script src="unique-features.js"></script>
+</body>
+</html>
